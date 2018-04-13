@@ -1,4 +1,4 @@
-<img src="resources/hippodrome.png">
+<img src="https://github.com/johnosullivan/hippodrome/blob/master/resources/hippodrome.png">
 
 <b>hippodrome</b> is a simple lightweight game server for introductory game development. The game server includes authentication (via jwt), socket.io, and sessions delegator. The repository includes some dropin clients to interface with the server in popular languages like swift and java. hippodrome is perfect for 2D indie games running on the Android and iOS platforms. hippodrome manages the session players and their data. The client side (the game) is only responsible acting of certains events that fires from the server. These events included but do not excluded matchmaking started, match found, countdown, session start, and match overview. The backbone of the project is socket.io and express which handles the websocket events and http routes respectfully.    
 
