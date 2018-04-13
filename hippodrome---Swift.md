@@ -17,7 +17,23 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 }
 ```
 
+
+
 ## API Calls
+
+| Event        | Description           | 
+| ------------- |:-------------:| 
+| SESSION_PRESTART | |
+| SESSION_COUNTDOWN_START | |
+| SESSION_COUNTDOWN_INTERVAL | |
+| SESSION_COMPLETED_OVERVIEW | |
+| SESSION_GO | |
+| JOIN_SESSION_FOUND | |
+| SESSION_PLAYER_READY | |
+| SESSION_PLAYER_DISCONNECTED | |
+| SESSION_PLAYER_NOT_READY | |
+| SESSION_FRAME | |
+   
 
 ### Registration 
 
@@ -75,4 +91,10 @@ let gameHandler: (HippodromeType, Any) -> Void = { type, data in
 }
 hippodrome.sharedInstance.sessionPrestartConfirm(handler: gameHandler)
 ```
+
+### Session Overview
+
+Once the ```SESSION_COMPLETED_OVERVIEW``` event has fire the websockets will be closed on the server side, but before that happens all players in the session will recevice a final results of all the players which was submitted once they flagged they were done. 
+***
+
 
